@@ -1,18 +1,47 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nso-player-poster.png">
-  <img src="./assets/nso-player.gif" alt="Thanh Duy, full-stack developer tại TP. Hồ Chí Minh (facebook.com/Mr.dduy). Hai ninja trang bị Thái Dương Cốt Ngọc, Mũ Hắc Tử, Cửu Vĩ, Shiraiji, Hakairo Yoroi và vũ khí 130x thi triển chiêu Lv.100 Kogoraseru (Cung) và Enko Bakusatsu (Kiếm) đánh Boss Hắc Long giữa rừng trăng.">
-</picture>
+<div align="center">
+  <h1>Hi there, I'm Duy! 👋</h1>
+  <p>
+    <strong>Full Stack Developer</strong> from Ho Chi Minh City, building web apps with <strong>React, TypeScript & ASP.NET Core</strong>.
+  </p>
 
-Mình phát triển ứng dụng web với **React, TypeScript và ASP.NET Core**, từ giao diện tương tác đến API và cơ sở dữ liệu.
+  <a href="https://github.com/thanhduykx?tab=followers"><img src="https://img.shields.io/github/followers/thanhduykx?label=Followers&style=for-the-badge&color=20232a" alt="GitHub Followers"></a>
+  <a href="https://www.facebook.com/Mr.dduy"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+</div>
 
-**Vị trí:** TP. Hồ Chí Minh
+<br/>
 
-<a href="https://www.facebook.com/Mr.dduy"><img src="./assets/facebook-button.svg" alt="Facebook · Mr.dduy" height="36"></a>
+## 🛠 Tech Stack
 
-## Dự án nổi bật
+### 💻 Front-end
+<div align="center">
+  <img src="https://img.shields.io/badge/react-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/javascript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+</div>
 
-**[Homeji](https://github.com/fogit-hd/EXE101_Homeji)** ([Backend](https://github.com/thanhduykx/Homeji_BE)) · React, TypeScript, ASP.NET Core, PostgreSQL, Supabase, SignalR, Google Maps, PayOS, MoMo, Ví điện tử, Docker
+### 🗄️ Back-end & Database
+<div align="center">
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">
+  <img src="https://img.shields.io/badge/postgresql-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
+</div>
 
-**[EduVietRAG](https://github.com/thanhduykx/PRN222_FINAL)** · ASP.NET Core Razor Pages, PostgreSQL, EF Core, SignalR, Gemini, Groq, RAG, Google OAuth, PayOS, MoMo, GitHub Actions
+### 🧰 Tools
+<div align="center">
+  <img src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/github%20actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+</div>
 
-**[CPMS](https://github.com/thanhduykx/SWD_Capstone)** · ASP.NET Core, PostgreSQL, Redis, RabbitMQ, Hangfire, SignalR, JWT, Docker
+---
+
+## 📈 Developer Metrics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
+    <img height="500" src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph">
+  </picture>
+</p>
