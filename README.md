@@ -34,14 +34,17 @@
   <img src="https://img.shields.io/badge/supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
 </div>
 
+## 🚀 Projects
+
+- **[Liquid Glass Button](https://github.com/thanhduykx/liquid-glass-button)**: refractive glass UI components for the web · TypeScript, WebGL2
+- **[Love Space](https://github.com/thanhduykx/love-space-dongson)**: family photo and video archive with a 3D Dong Son drum · Node.js, Three.js, Supabase
+- **[win-field-kit](https://github.com/thanhduykx/win-field-kit)**: Windows inventory, debloat and LAN scan toolkit · PowerShell, Python
+- **[Forensic Recover](https://github.com/thanhduykx/forensic-recover)**: offline, read-only file recovery suite · Rust, Kotlin, Swift
+
 ---
 
 ## 📈 Developer Metrics
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
-    <img height="500" src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph">
-  </picture>
+  <img src="https://ghchart.rshah.org/thanhduykx" alt="GitHub contribution graph">
 </p>
