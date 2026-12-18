@@ -102,5 +102,8 @@
 ## 📈 Developer Metrics
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/thanhduykx" alt="GitHub contribution graph">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-3d-dark.svg">
+    <img src="./assets/contrib-3d-light.svg" width="100%" alt="3D contribution graph of the last year, with languages by code size">
+  </picture>
 </p>
