@@ -35,10 +35,10 @@
 
 ## 🚀 Projects
 
-- **[Liquid Glass Button](https://github.com/thanhduykx/liquid-glass-button)**: refractive glass UI components for the web · TypeScript, WebGL2
-- **[Love Space](https://github.com/thanhduykx/love-space-dongson)**: family photo and video archive with a 3D Dong Son drum · Node.js, Three.js, Supabase
-- **[win-field-kit](https://github.com/thanhduykx/win-field-kit)**: Windows inventory, debloat and LAN scan toolkit · PowerShell, Python
+- **Zalo PC Rs** (private): native desktop client for Zalo PC · Rust, Tauri v2
+- **[TimeMachine-NG](https://github.com/thanhduykx/TimeMachine-NG)**: Windows system snapshot and one-click rollback · C#, .NET 10, WPF, Win32
 - **[Forensic Recover](https://github.com/thanhduykx/forensic-recover)**: offline, read-only file recovery suite · Rust, Kotlin, Swift
+- **[win-field-kit](https://github.com/thanhduykx/win-field-kit)**: Windows inventory, debloat and LAN scan toolkit · PowerShell, Python
 
 ---
 
