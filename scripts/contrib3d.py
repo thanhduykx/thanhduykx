@@ -10,7 +10,7 @@ from collections import Counter
 from html import escape
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent.parent / "assets"
+OUT = Path(__file__).resolve().parent.parent / "build"  # not committed: published to the render branch
 QUERY = """{ viewer { login contributionsCollection {
   contributionCalendar { totalContributions weeks { contributionDays {
     contributionCount contributionLevel date weekday } } } }

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/garden.webp" width="100%" alt="Duy's garden: twelve floating islands, one for each month of GitHub contributions, with one tree per week">
+  <img src="https://raw.githubusercontent.com/thanhduykx/thanhduykx/render/garden.webp" width="100%" alt="Duy's garden: twelve floating islands, one for each month of GitHub contributions, with one tree per week">
 </p>
 
 <h3 align="center">Hi, I'm Duy. I grow software in Ho Chi Minh City.</h3>
@@ -122,7 +122,7 @@ The garden is drawn from my real GitHub activity and regrows every Monday.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-3d-dark.svg">
-    <img src="./assets/contrib-3d-light.svg" width="100%" alt="3D contribution graph of the last year, with languages by code size">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thanhduykx/thanhduykx/render/contrib-3d-dark.svg">
+    <img src="https://raw.githubusercontent.com/thanhduykx/thanhduykx/render/contrib-3d-light.svg" width="100%" alt="3D contribution graph of the last year, with languages by code size">
   </picture>
 </p>

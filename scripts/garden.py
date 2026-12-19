@@ -24,7 +24,8 @@ from PIL import Image
 from contrib3d import OUT, fetch
 
 SCENE = Path(__file__).resolve().parent / "garden3d"
-FRAMES, FRAME_MS, TIMEOUT_S = 40, 110, 240
+FRAMES, FRAME_MS, TIMEOUT_S = 110, 40, 240  # 25 fps, 4.4 s loop
+WIDTH, QUALITY = 1000, 55
 
 
 def find_browser():
@@ -116,8 +117,10 @@ def main():
     if args.still:
         images[0].save(args.still)
         return
+    OUT.mkdir(exist_ok=True)
     path = OUT / "garden.webp"
-    images[0].save(path, save_all=True, append_images=images[1:], duration=FRAME_MS, loop=0, quality=72, method=6)
+    images = [im.resize((WIDTH, round(im.height * WIDTH / im.width)), Image.LANCZOS) for im in images]
+    images[0].save(path, save_all=True, append_images=images[1:], duration=FRAME_MS, loop=0, quality=QUALITY, method=4)
     print(f"{path.name}: {path.stat().st_size // 1024} KB")
 
 
