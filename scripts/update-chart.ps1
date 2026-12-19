@@ -2,7 +2,7 @@
 # Started by the Windows scheduled task "GitHub Profile 3D Chart". Log: .git\chart-update.log
 $repo = Split-Path -Parent $PSScriptRoot
 $log = Join-Path $repo '.git\chart-update.log'
-$charts = 'assets/contrib-3d-light.svg', 'assets/contrib-3d-dark.svg', 'assets/garden-light.svg', 'assets/garden-dark.svg'
+$charts = 'assets/contrib-3d-light.svg', 'assets/contrib-3d-dark.svg', 'assets/garden.webp'
 $env:GIT_TERMINAL_PROMPT = '0'
 $env:GCM_INTERACTIVE = 'never'
 
