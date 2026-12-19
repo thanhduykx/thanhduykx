@@ -29,15 +29,20 @@ The garden is drawn from my real GitHub activity and regrows every Monday.
 
 | | Project | What it does | Grown with |
 | --- | --- | --- | --- |
-| 🌲 | **[Forensic Recover](https://github.com/thanhduykx/forensic-recover)** | Offline, read-only file recovery for desktop, Android and iOS | Rust, Tauri, Kotlin, JNI, Swift |
-| 🍃 | **[TimeMachine-NG](https://github.com/thanhduykx/TimeMachine-NG)** | Windows system snapshot and one-click rollback | C#, .NET 10, WPF, Win32 |
-| 🌾 | **[win-field-kit](https://github.com/thanhduykx/win-field-kit)** | Windows inventory, debloat, LAN scan and static `.exe` triage | PowerShell, Python |
-| 🌻 | **[ViTriAo](https://github.com/thanhduykx/ViTriAo)** | iOS GPS location simulator, no jailbreak | Swift, Rust, Tokio |
-| 🌵 | **Zalo PC Rs** 🔒 | Native desktop client for Zalo PC | Rust, Tauri v2, React, TypeScript, SQLite |
-| 🌷 | **[Homeji](https://github.com/fogit-hd/EXE101_Homeji)** | Rental platform: rooms on a map, roommates, listings | React, TypeScript, ASP.NET Core, PostgreSQL, SignalR |
-| 🌿 | **CPMS** 🔒 | Back-end capstone project | ASP.NET Core, PostgreSQL, Redis, RabbitMQ, Hangfire |
+| 🛡️ | **[Forensic Recover](https://github.com/thanhduykx/forensic-recover)** | Offline, read-only file recovery for desktop, Android and iOS | Rust, Tauri, Kotlin, JNI, Swift |
+| 🗝️ | **[HandshakeHunter](https://github.com/thanhduykx/HandshakeHunter)** | Scan nearby WiFi, capture the WPA handshake and crack it — with GPU crack-time analysis | Bash, Python, aircrack-ng |
+| 🧊 | **[FreezeTag](https://github.com/thanhduykx/FreezeTag)** | Finds where a trial app hides its clock, then freezes time so it never expires | C#, .NET 10, native C++ |
+| 🎭 | **[IdentityMask](https://github.com/thanhduykx/XoayChuyen)** | A separate identity per site: rotates Canvas/Cookie fingerprints and hands out traceable email aliases | JavaScript, MV3 |
+| 🛰️ | **[ViTriAo](https://github.com/thanhduykx/ViTriAo)** | Moves an iPhone's GPS anywhere, no jailbreak | Swift, Rust, Tokio |
+| 🧪 | **[Meta Studio](https://github.com/thanhduykx/MetaStudio)** | Inspects and scrubs photo metadata, and reads C2PA / AI-prompt provenance | Kotlin, Python, ExifTool |
+| 🧰 | **[win-field-kit](https://github.com/thanhduykx/win-field-kit)** | Windows inventory, safe debloat, LAN scan and static `.exe` triage | PowerShell, Python |
+| ⚡ | **[win-diag-fix](https://github.com/thanhduykx/win-diag-fix)** | Windows 11 tune-up scripts, plus an Acer NitroSense hidden-feature unlock | PowerShell |
+| 🧠 | **[QuizPeek Pro](https://github.com/thanhduykx/quizpeek-custom-extension)** | Reads a quiz with the Gemini API and suggests the answer on Wayground | JavaScript, MV3, Gemini |
+| 🔗 | **[Đấu Trí Auto](https://github.com/thanhduykx/dautri-auto-extension)** | Plays the word-chain game on dautri.com for you, in Vietnamese and English | JavaScript, MV3 |
+| 📅 | **[FAP Class Switcher](https://github.com/thanhduykx/fap-class-switcher-ext)** | Weekly timetable grid, vacancy scanner and quick class-switch helper for FPT students | JavaScript, MV3 |
+| 🎙️ | **[Messenger Voice Downloader](https://github.com/thanhduykx/messenger-voice-downloader)** | One click to download any voice message on Messenger Web | JavaScript, MV3 |
 
-<sub>🔒 walled garden: private repository</sub>
+<sub>⚖️ Security tools are for machines and accounts you own or are allowed to test.</sub>
 
 ## 🌍 Tech stack
 
