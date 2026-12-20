@@ -41,7 +41,7 @@ The garden is drawn from my real GitHub activity and regrows every Monday.
 | 🔗 | **[Đấu Trí Auto](https://github.com/thanhduykx/dautri-auto-extension)** | Plays the word-chain game on dautri.com for you, in Vietnamese and English | JavaScript, MV3 |
 | 🗝️ | **[Mask_Infor](https://github.com/thanhduykx/XoayChuyen)** | use hidden information to send to the web, avoid scanning personal data or revealing your location |
 | 🎙️ | **[Messenger Voice Downloader](https://github.com/thanhduykx/messenger-voice-downloader)** | One click to download any voice message on Messenger Web | JavaScript, MV3 |
-| more | **[]()** | |
+| more | **[REPO](https://github.com/thanhduykx?tab=repositories)** | |
 <sub>⚖️ Security tools are for machines and accounts you own or are allowed to test.</sub>
 
 ## 🌍 Tech stack
