@@ -39,7 +39,7 @@ The garden is drawn from my real GitHub activity and regrows every Monday.
 | ⚡ | **[win-diag-fix](https://github.com/thanhduykx/win-diag-fix)** | Windows 11 tune-up scripts, plus an Acer NitroSense hidden-feature unlock | PowerShell |
 | 🧠 | **[QuizPeek Pro](https://github.com/thanhduykx/quizpeek-custom-extension)** | Reads a quiz with the Gemini API and suggests the answer on Wayground | JavaScript, MV3, Gemini |
 | 🔗 | **[Đấu Trí Auto](https://github.com/thanhduykx/dautri-auto-extension)** | Plays the word-chain game on dautri.com for you, in Vietnamese and English | JavaScript, MV3 |
-
+|    | **[Mask_Infor](https://github.com/thanhduykx/XoayChuyen)** | use hidden information to send to the web, avoid scanning personal data or revealing your location |
 | 🎙️ | **[Messenger Voice Downloader](https://github.com/thanhduykx/messenger-voice-downloader)** | One click to download any voice message on Messenger Web | JavaScript, MV3 |
 
 <sub>⚖️ Security tools are for machines and accounts you own or are allowed to test.</sub>
