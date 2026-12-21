@@ -131,3 +131,11 @@ The garden is drawn from my real GitHub activity and regrows every Monday.
     <img src="https://raw.githubusercontent.com/thanhduykx/thanhduykx/render/contrib-3d-light.svg" width="100%" alt="3D contribution graph of the last year, with languages by code size">
   </picture>
 </p>
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
