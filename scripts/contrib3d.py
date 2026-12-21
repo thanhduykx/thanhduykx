@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Draw the 3D contribution graph (light and dark SVG) used by README.md.
 
 Needs Python 3.9+ and a signed-in GitHub CLI. Run: python scripts/contrib3d.py

@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 # Weekly refresh of the garden and the 3D contribution graph: pull, redraw, publish.
 # Images go to the "render" branch, which is replaced by a single parentless commit
 # every time, so old versions do not pile up in the repository.

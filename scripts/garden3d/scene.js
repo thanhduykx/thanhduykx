@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Renders one seamless loop of the garden and posts every frame to render.py.
 import * as THREE from 'three';
 

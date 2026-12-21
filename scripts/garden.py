@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Render the 3D garden banner (animated WebP) used by README.md.
 
 Twelve islands, one per month; four trees each, one per week of the month
